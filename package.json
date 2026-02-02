@@ -1,0 +1,40 @@
+{
+  "name": "hodowla-psow-rasowych",
+  "version": "1.0.0",
+  "description": "Strona WWW - Hodowla Psów Rasowych",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "fetch-images": "node scripts/fetch-best-images.js",
+    "fetch-images:hero": "node scripts/fetch-best-images.js --section=hero",
+    "fetch-images:gallery": "node scripts/fetch-best-images.js --section=gallery",
+    "fetch-images:dogs": "node scripts/fetch-best-images.js --section=dogs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.9.1",
+    "@types/node": "^25.0.3",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "axios": "^1.13.2",
+    "framer-motion": "^11.18.2",
+    "next": "^16.1.1",
+    "openai": "^6.16.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-hook-form": "^7.70.0",
+    "react-icons": "^5.5.0",
+    "react-image-gallery": "^1.3.0",
+    "react-pixels": "^0.5.9",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.23",
+    "postcss": "^8.5.6",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^3.4.0"
+  }
+}
